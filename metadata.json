@@ -1,0 +1,6 @@
+{
+  "name": "PAYGO.WORLD",
+  "description": "ONE APP. ONE WORLD. EVERYTHING CONNECTED. Luxury mobile-first Super App for multi-currency payments, banking, shopping, travel, and 20 connected daily services.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
